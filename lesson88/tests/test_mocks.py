@@ -100,7 +100,7 @@ def test_patch_product_with_mock(
         {"price": 105.0}
     )
 
-def test_patch_product_not_found_mock(
+def test_get_product_not_found_mock(
     client: TestClient,
     monkeypatch: pytest.MonkeyPatch
 ):
@@ -192,7 +192,7 @@ def test_get_cars_list_with_mock(
     )
 
 
-def test_get_product_not_found_mock(
+def test_patch_product_not_found_mock(
     client: TestClient,
     monkeypatch: pytest.MonkeyPatch
 ):
