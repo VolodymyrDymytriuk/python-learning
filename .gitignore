@@ -1,5 +1,4 @@
 __pycache__/
-.pytest_cache/
-htmlcov/
-.coverage
-.venv/
+*.pyc
+catalog.db
+catalog.db-*
